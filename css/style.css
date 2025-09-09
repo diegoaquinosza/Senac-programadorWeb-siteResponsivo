@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #ffffff;
+  color: #3b3b3b;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  line-height: 1.6e;
+}
+
+header {
+  color: #ffffff;
+  background: linear-gradient(35deg, #d5f8ae 0%, #35c8b5 35%);
+  padding: 1em 0;
+}
+
+.conteiner {
+  padding: 2em 0;
+  width: 90%;
+  margin: 0 auto;
+  max-width: 70em;
+  
+
+  /* display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center; */
+}
+
+#contsobre, #contato{
+  background-color: #e6fcf9;
+  width: 100%;
+}
+
+#titulo {
+  text-align: center;
+  margin-bottom: 0.5em;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1em;
+}
+
+.hero {
+  background-color: #ffffff;
+  text-align: center;
+  padding: 3em 1em;
+}
+
+.hero h2 {
+  font-size: 2em;
+  margin-bottom: 0.5em;
+}
+
+.menu {
+  color: #ffffff;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.menu:hover,
+.menu:active {
+  color: #5e5e5e;
+  text-align: center;
+  transition: 0.4s ease;
+}
+
+.fotoperfil {
+  width: 12em;
+  border-radius: 50%;
+}
+
+.sobre,
+.servicos {
+  background-color: #ffffff;
+  text-align: center;
+  
+}
+
+.sobre h2,
+.sobre p,
+.servicos h2 {
+  text-align: center;
+  margin-bottom: 1em;
+}
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(15em, 1fr));
+  margin-top: 1em;
+  gap: 1.5em;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 1em;
+  border-radius: 0.5em;
+  box-shadow: 0 3px 10px #35c8b5;
+  transition: 0.4s;
+}
+.card:hover {
+  transform: translateY(-1em);
+}
+
+.fotocontato {
+  width: 5em;
+}
+
+footer {
+  text-align: center;
+  padding: 0.5em;
+  color: #ffffff;
+  background: linear-gradient(220deg, #d5f8ae 0%, #35c8b5 45%);
+  margin-top: auto;
+  /* bottom: 0;
+  position: absolute;
+  width: 100%; */
+}
