@@ -66,6 +66,10 @@ nav {
   font-weight: bold;
 }
 
+#servicos{
+  height: 20em;
+}
+
 .menu:hover,
 .menu:active {
   color: #5e5e5e;
@@ -82,7 +86,6 @@ nav {
 .servicos {
   background-color: #ffffff;
   text-align: center;
-  
 }
 
 .sobre h2,
@@ -99,13 +102,20 @@ nav {
   gap: 1.5em;
 }
 
+h3{
+  margin-bottom: 0.5em;
+}
+
 .card {
   background-color: #ffffff;
   padding: 1em;
   border-radius: 0.5em;
   box-shadow: 0 3px 10px #35c8b5;
   transition: 0.4s;
+  height: 10em;
+  align-content: center;
 }
+
 .card:hover {
   transform: translateY(-1em);
 }
