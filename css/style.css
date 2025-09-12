@@ -24,12 +24,6 @@ header {
   width: 90%;
   margin: 0 auto;
   max-width: 70em;
-  
-
-  /* display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    align-items: center; */
 }
 
 #contsobre, #contato{
